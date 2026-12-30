@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LocalGrowth SA helps South African small businesses build a stronger online presence with clean websites and practical local visibility support.">
+  <meta name="theme-color" content="#101914">
+  <title>LocalGrowth SA | Get found. Get chosen.</title>
+  <style>
+    :root{--ink:#142019;--muted:#647168;--paper:#f7f8f5;--white:#fff;--green:#b8f36b;--line:#e4e9e2;--dark:#101914;--max:1120px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-size:18px;font-weight:800;letter-spacing:-.7px}.brand span{color:#679b35}.navlinks{display:flex;align-items:center;gap:30px;font-size:13px;color:#536057}.navlinks a:hover{color:var(--ink)}
+    .navcta,.button{display:inline-flex;align-items:center;justify-content:center;background:var(--dark);color:white;padding:13px 19px;border-radius:5px;font-size:13px;font-weight:650;transition:.2s}.navcta:hover,.button:hover{background:#2a3a2f;transform:translateY(-1px)}
+    .hero{padding:100px 0 92px;display:grid;grid-template-columns:1.12fr .88fr;gap:70px;align-items:center}
+    .eyebrow{font-size:11px;font-weight:750;letter-spacing:2px;text-transform:uppercase;color:#648b43;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:24px;height:1px;background:#83ae58}
+    h1{font-size:clamp(46px,6vw,76px);line-height:1.02;letter-spacing:-4.5px;margin:22px 0 24px;font-weight:750;max-width:650px}
+    h1 em{font-style:normal;color:#6d9e43}.hero p{font-size:17px;line-height:1.75;color:var(--muted);max-width:540px;margin:0 0 30px}.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.textlink{font-size:13px;font-weight:650;padding:12px 8px}
+    .visual{background:#e8eee3;border-radius:8px;min-height:390px;padding:28px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+    .visual:before,.visual:after{content:"";position:absolute;border:1px solid rgba(49,83,48,.13);border-radius:50%;width:370px;height:370px}.visual:after{width:270px;height:270px}
+    .mock{position:relative;z-index:1;width:min(100%,340px);background:white;border-radius:7px;padding:22px;box-shadow:0 22px 55px rgba(29,49,31,.13);transform:rotate(-2deg)}
+    .mocktop{display:flex;justify-content:space-between;align-items:center;font-size:9px;color:#7a857c;border-bottom:1px solid #edf0eb;padding-bottom:13px}
+    .mocklogo{font-size:12px;font-weight:800;color:#26372a}.mockhero{padding:24px 0 18px}.mockhero small{font-size:8px;letter-spacing:1px;color:#719a4f;font-weight:800}.mockhero strong{display:block;font-size:25px;line-height:1.08;letter-spacing:-1px;margin:8px 0}.mockhero p{font-size:9px;line-height:1.5;color:#7c887f;margin:0 0 14px}.mockbtn{display:inline-block;background:#17251b;color:white;padding:8px 12px;font-size:8px;border-radius:2px}.mocktiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}.tile{background:#f2f5ef;padding:12px;font-size:8px;color:#607064}.tile b{display:block;color:#243428;font-size:10px;margin-bottom:4px}
+    .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:23px 0}.trustinner{display:flex;justify-content:space-between;align-items:center;gap:24px}.trustlabel{font-size:11px;color:#7c877e;text-transform:uppercase;letter-spacing:1.4px}.trustitems{display:flex;gap:35px;flex-wrap:wrap;font-size:12px;font-weight:650;color:#4e5c51}
+    section{padding:94px 0}.sectionhead{max-width:620px;margin-bottom:42px}.sectionhead h2{font-size:clamp(32px,4vw,46px);line-height:1.1;letter-spacing:-2px;margin:13px 0}.sectionhead p{color:var(--muted);margin:0;font-size:15px}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:white;border:1px solid var(--line);padding:27px 25px;border-radius:6px;min-height:220px}.num{font-size:11px;color:#7a9e5a;font-weight:800;letter-spacing:1px}.service h3{font-size:18px;letter-spacing:-.4px;margin:24px 0 9px}.service p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}
+    .approach{background:var(--dark);color:white}.approach .sectionhead p{color:#aeb9af}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:35px}.step{border-top:1px solid #39473c;padding-top:20px}.step span{color:var(--green);font-size:11px;font-weight:800;letter-spacing:1px}.step h3{font-size:19px;margin:15px 0 8px}.step p{color:#aeb9af;font-size:13px;line-height:1.7;margin:0}
+    .statement{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.statement h2{font-size:clamp(34px,4vw,48px);letter-spacing:-2px;line-height:1.1;margin:14px 0}.statement p{color:var(--muted);font-size:15px}.statementbox{background:#e9efe4;padding:32px;border-radius:6px}.statementbox strong{font-size:18px;line-height:1.45;display:block;letter-spacing:-.4px}.statementbox span{display:block;margin-top:16px;color:#6c796e;font-size:12px}
+    .contact{padding:0 0 90px}.contactpanel{background:var(--green);padding:54px 58px;border-radius:7px;display:flex;justify-content:space-between;align-items:center;gap:30px}.contactpanel h2{font-size:clamp(30px,4vw,43px);line-height:1.1;letter-spacing:-2px;margin:0 0 10px}.contactpanel p{margin:0;color:#40513a;font-size:14px}.contactpanel .button{background:var(--dark);white-space:nowrap}
+    footer{background:var(--dark);color:#b3beb5;padding:27px 0;font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot strong{color:white;font-size:14px}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:42px;padding:72px 0}.visual{min-height:330px}.services{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:25px}.statement{grid-template-columns:1fr;gap:28px}.contactpanel{padding:36px 28px;align-items:flex-start;flex-direction:column}.trustinner{align-items:flex-start;flex-direction:column}.trustitems{gap:15px 25px}}
+    @media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:70px}.navlinks{gap:14px}.navlinks a:not(.navcta){display:none}.navcta{padding:10px 12px;font-size:11px}h1{letter-spacing:-2.8px}.hero{padding:60px 0}.visual{padding:18px;min-height:300px}.mock{padding:17px}.trustitems{font-size:11px}section{padding:70px 0}.foot{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#" aria-label="LocalGrowth SA home">localgrowth<span>SA.</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#services">What we do</a><a href="#approach">Our approach</a><a href="#about">About</a>
+      <a class="navcta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">Digital foundations for local business</div>
+        <h1>Get found.<br>Get chosen.<br><em>Grow locally.</em></h1>
+        <p>We help South African small businesses build a clear, credible online presence — with practical websites and the digital essentials that help customers find and trust you.</p>
+        <div class="actions">
+          <a class="button" href="#contact">Start a conversation <span aria-hidden="true">&nbsp;↗</span></a>
+          <a class="textlink" href="#services">Explore services <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="visual" aria-label="Illustration of a clean business website">
+        <div class="mock">
+          <div class="mocktop"><span>YOUR BUSINESS, ONLINE</span><span>HOME &nbsp; ABOUT &nbsp; CONTACT</span></div>
+          <div class="mockhero"><small>LOCAL SERVICE. REAL PEOPLE.</small><strong>A better first impression starts here.</strong><p>A clear message, a polished website and an easy way for customers to reach you.</p><span class="mockbtn">GET IN TOUCH ↗</span></div>
+          <div class="mocktiles"><div class="tile"><b>Built for clarity</b>Simple, useful design</div><div class="tile"><b>Made for mobile</b>Ready for every screen</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trust"><div class="wrap trustinner"><div class="trustlabel">The essentials, done well</div><div class="trustitems"><span>✓&nbsp; Professional websites</span><span>✓&nbsp; Local visibility</span><span>✓&nbsp; Mobile-first design</span><span>✓&nbsp; Ongoing support</span></div></div></div>
+
+    <section id="services" class="wrap">
+      <div class="sectionhead"><div class="eyebrow">What we do</div><h2>Make it easier for customers to choose you.</h2><p>Your online presence should answer the basics quickly: what you do, where you operate, why customers can trust you and how to get in touch.</p></div>
+      <div class="services">
+        <article class="service"><div class="num">01 / WEB DESIGN</div><h3>Business websites</h3><p>Clean, responsive websites that explain your services, build confidence and turn visits into enquiries — without unnecessary complexity.</p></article>
+        <article class="service"><div class="num">02 / LOCAL PRESENCE</div><h3>Local search foundations</h3><p>Practical support for your Google Business Profile and key business information, helping nearby customers discover the right details.</p></article>
+        <article class="service"><div class="num">03 / CONTINUED CARE</div><h3>Updates & support</h3><p>Keep your digital presence useful as your business changes, with straightforward updates, maintenance and ongoing guidance.</p></article>
+      </div>
+    </section>
+
+    <section id="approach" class="approach">
+      <div class="wrap">
+        <div class="sectionhead"><div class="eyebrow">A straightforward process</div><h2>Simple from the first conversation.</h2><p>No jargon or oversized packages. Just a clear process focused on what your business actually needs.</p></div>
+        <div class="steps">
+          <div class="step"><span>STEP 01</span><h3>Understand</h3><p>We learn about your business, your customers and what you need your online presence to achieve.</p></div>
+          <div class="step"><span>STEP 02</span><h3>Build</h3><p>We shape the content and design into a focused, mobile-friendly experience that reflects your business.</p></div>
+          <div class="step"><span>STEP 03</span><h3>Improve</h3><p>We help you keep the essentials current and identify sensible next steps as your business grows.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="wrap statement">
+      <div><div class="eyebrow">LocalGrowth SA</div><h2>Good businesses deserve to be seen.</h2><p>LocalGrowth SA exists to make useful digital tools more accessible to local businesses. We believe a professional online presence should be clear, practical and proportionate to the business behind it.</p></div>
+      <div class="statementbox"><strong>“Technology should make running and growing a business simpler — not more complicated.”</strong><span>A practical, people-first approach to digital growth.</span></div>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <div class="contactpanel"><div><h2>Ready to strengthen<br>your online presence?</h2><p>Tell us a little about your business. Let's see what makes sense.</p></div><div class="actions"><a class="button" href="mailto:localgrowthsa@gmail.com?subject=LocalGrowth%20SA%20enquiry">Email LocalGrowth SA&nbsp; ↗</a><a class="textlink" href="tel:+27648978786">Call 064 897 8786</a></div></div>
+    </section>
+  </main>
+
+  <footer><div class="wrap foot"><strong>localgrowthSA.</strong><span>Digital foundations for local business.</span><span>© <span id="year">2026</span> LocalGrowth SA</span></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
